@@ -306,13 +306,13 @@ export default function App() {
                     transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
                     className="text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tight leading-[1.1] sm:leading-[1] font-display"
                   >
-                    I Build Systems That <span className="text-accent italic font-medium">Help</span>
+                    I Build Systems That <span className="text-accent font-medium">Help</span>
                   </motion.h1>
                   <motion.h1 
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                    className="text-accent text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl italic font-medium leading-[1.1] sm:leading-[1] font-display"
+                    className="text-accent text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-medium leading-[1.1] sm:leading-[1] font-display"
                   >
                     Businesses
                   </motion.h1>
