@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-accent: #6366f1;
+  --color-secondary: #FFFFFF;
+  --color-bg: #050505;
+  --color-card-bg: rgba(255, 255, 255, 0.03);
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.1); }
+  }
+  @keyframes border-pulse {
+    0% { border-color: rgba(99, 102, 241, 0.1); }
+    50% { border-color: rgba(99, 102, 241, 0.4); }
+    100% { border-color: rgba(99, 102, 241, 0.1); }
+  }
+
+  --animate-pulse-glow: pulse-glow 6s ease-in-out infinite;
+  --animate-border-pulse: border-pulse 3s ease-in-out infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-secondary font-sans antialiased selection:bg-accent selection:text-white;
+  }
+}
